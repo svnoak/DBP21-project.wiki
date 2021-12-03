@@ -1,0 +1,7 @@
+Subject to change
+
+# Game Idea
+Spelplanen är rektangulärt och karaktären börjar i mitten av planen. Motståndarna spawnar i kanterna av spelplanen och anfaller genom att ta sig fram till spelaren och slå den eller genom att skjuta någon form av projektil. Spelaren kan röra sig runt på planen och ta skydd bakom diverse objekt. Genom att använda sin basic-attack så förgör spelaren motståndarna.
+
+# Game concept
+XXX är ett spel där man spelar som en afrikansk tjej eller kille som ska bekämpa en Alien lik invasion. Spelaren kommer att starta på en ödslig plats i naturen där denne måste överleva waves av Aliens för att ta sig till nästa nivå. Under en runda med bekämpar spelaren sina motståndare med givet vapen och klarar denne en runda av waves så kan spelaren välja mellan olika perks och crafts innan spelaren väljer att gå vidare till nästa runda. Efter X antal rundor kommer spelaren att möta en Alien-boss i stället för Alien-monster. Både monster och bossar kan droppa saker som ens karaktär kan använda sig av. När spelaren förgör sina motståndare tilldelas denne även experience vilket gör att karaktären kan gå upp i level och får då ökade stats (liv och skada), plus att monster och bossar ger poäng som syns på en scoreboard.
