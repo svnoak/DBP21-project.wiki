@@ -1,16 +1,16 @@
-## Javascript functions for posting to game or API
+## Javascript functions
 
-|FUNCTION   |ARGUMENTS   |RETURNS   |
-|---|---|---|
-|`createNPC()`   |spritename, groupname, health, weapon, damage, speed, mass   |createdNPC as sprite   |
-|`updateAttribute()`   |spritename, health, speed, damage   |true, false   |
-|`enemyHit()`   |group, weapon   |true, false   |
-|`playerHit()`|player, weapon|true, false|
-|`loadLeaderboard()`|limit|amount of players with score according to limit|
-|`loginUser()`|username, password|userID on success or failCode|
-|`deleteAccount()`|id|userID on success or failCode|
-|`updateUser()`|id, data|userID and data on success or failCode|
-|`getPlayer()`|id|playerInfo on success or failCode|
+|SCENE|FUNCTION   |ARGUMENTS   |RETURNS   |
+|---|---|---|---|
+|GAME|`createNPC()`   |spritename, groupname, health, weapon, damage, speed, mass   |createdNPC as sprite   |
+|GAME|`updateAttribute()`   |spritename, health, speed, damage   |true, false   |
+|GAME|`enemyHit()`   |group, weapon   |true, false   |
+|GAME|`playerHit()`|player, weapon|true, false|
+|LEADERBOARD|`loadLeaderboard()`|limit|amount of players with score according to limit|
+|LOGIN|`loginUser()`|username, password|userID on success or failCode|
+|PROFILE|`deleteAccount()`|id|userID on success or failCode|
+|PROFILE|`updateUser()`|id, data|userID and data on success or failCode|
+|PROFILE|`getPlayer()`|id|playerInfo on success or failCode|
 
 ## PHP API
 |METHOD|FUNCTION   |ARGUMENTS   |RETURNS   |
