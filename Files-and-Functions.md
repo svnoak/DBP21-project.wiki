@@ -130,8 +130,8 @@ highscore
 ||`saveToJSON()`|file, data|true, false|
 ||`sendJSON()`|message, httpcode|null|
 ||`getMaxID()`|file||
-|POST|`getEntryByID()`|file, id|entry from file|
-|POST|`getTopPlayers()`|limit|topPlayers depending on score according to limit|
+|GET|`getEntryByID()`|file, id|entry from file|
+|GET|`getTopPlayers()`|limit|topPlayers depending on score according to limit|
 |POST|`createUser()`|name, email, password|userObject|
 |PATCH|`updateUser()`|id, data|userObject with new data|
 |POST|`authenticateUser()`|username, passoword|true, false|
